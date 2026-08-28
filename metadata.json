@@ -1,0 +1,6 @@
+{
+  "name": "CRM Nexus",
+  "description": "Sistema de gestión de clientes integral 2026: Embudo comercial, ciclo documental (Quote-to-Cash), cotejo documental, sincronía CRM/ERP y asistente IA agentico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
