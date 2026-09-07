@@ -10,54 +10,64 @@ import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.SideEffect
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
 import androidx.core.view.WindowCompat
 
 private val DarkColorScheme = darkColorScheme(
-    primary = BentoPrimary,
-    onPrimary = Color.White,
-    primaryContainer = BentoHeroOnContainer,
-    onPrimaryContainer = BentoHeroContainer,
-    secondary = BentoBadgeSkyText,
-    onSecondary = Color.White,
-    secondaryContainer = BrandSurfaceDarkVariant,
-    onSecondaryContainer = Color(0xFFEADDFF),
-    tertiary = BentoBadgeMintText,
-    onTertiary = Color.White,
-    tertiaryContainer = Color(0xFF2B2930),
-    onTertiaryContainer = BentoBadgeMint,
+    primary = VividInversePrimary,
+    onPrimary = VividOnPrimaryFixed,
+    primaryContainer = VividPrimary,
+    onPrimaryContainer = VividOnPrimaryContainer,
+    inversePrimary = VividPrimary,
+    secondary = VividSecondaryFixedDim,
+    onSecondary = VividOnSecondaryFixed,
+    secondaryContainer = VividSecondary,
+    onSecondaryContainer = VividOnSecondaryContainer,
+    tertiary = VividTertiaryFixedDim,
+    onTertiary = VividOnTertiaryFixed,
+    tertiaryContainer = VividTertiary,
+    onTertiaryContainer = VividOnTertiaryContainer,
+    error = VividError,
+    onError = VividOnError,
+    errorContainer = VividErrorContainer,
+    onErrorContainer = VividOnErrorContainer,
     background = BrandBackgroundDark,
-    onBackground = Color(0xFFE6E0E9),
+    onBackground = VividInverseOnSurface,
     surface = BrandSurfaceDark,
-    onSurface = Color(0xFFE6E0E9),
+    onSurface = VividInverseOnSurface,
     surfaceVariant = BrandSurfaceDarkVariant,
-    onSurfaceVariant = Color(0xFFCAC4D0),
+    onSurfaceVariant = VividOutlineVariant,
     outline = BrandBorderDark
 )
 
 private val LightColorScheme = lightColorScheme(
-    primary = BentoPrimary,
-    onPrimary = Color.White,
-    primaryContainer = BentoHeroContainer,
-    onPrimaryContainer = BentoHeroOnContainer,
-    secondary = BentoTextPrimary,
-    onSecondary = Color.White,
-    secondaryContainer = BentoSurfaceVariant,
-    onSecondaryContainer = BentoTextPrimary,
-    tertiary = StatusWon,
-    onTertiary = Color.White,
-    tertiaryContainer = BentoBadgeMint,
-    onTertiaryContainer = BentoBadgeMintText,
-    background = BentoBackground,
-    onBackground = BentoTextPrimary,
-    surface = BentoSurface,
-    onSurface = BentoTextPrimary,
-    surfaceVariant = BentoSurfaceVariant,
-    onSurfaceVariant = BentoTextSecondary,
-    outline = BentoBorder
+    primary = VividPrimary,
+    onPrimary = VividOnPrimary,
+    primaryContainer = VividPrimaryContainer,
+    onPrimaryContainer = VividOnPrimaryContainer,
+    inversePrimary = VividInversePrimary,
+    secondary = VividSecondary,
+    onSecondary = VividOnSecondary,
+    secondaryContainer = VividSecondaryContainer,
+    onSecondaryContainer = VividOnSecondaryContainer,
+    tertiary = VividTertiary,
+    onTertiary = VividOnTertiary,
+    tertiaryContainer = VividTertiaryContainer,
+    onTertiaryContainer = VividOnTertiaryContainer,
+    error = VividError,
+    onError = VividOnError,
+    errorContainer = VividErrorContainer,
+    onErrorContainer = VividOnErrorContainer,
+    background = VividBackground,
+    onBackground = VividOnBackground,
+    surface = VividSurface,
+    onSurface = VividOnSurface,
+    surfaceVariant = VividSurfaceVariant,
+    onSurfaceVariant = VividOnSurfaceVariant,
+    outline = VividOutline,
+    outlineVariant = VividOutlineVariant
 )
 
 @Composable
@@ -99,3 +109,4 @@ fun MyApplicationTheme(
         content = content
     )
 }
+

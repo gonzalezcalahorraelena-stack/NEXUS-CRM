@@ -2,60 +2,124 @@ package com.example.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Bento Grid Theme Palette
-val BentoBackground = Color(0xFFF7F2FA)          // Soft lavender canvas
-val BentoSurface = Color(0xFFFFFFFF)             // Clean white tile
-val BentoSurfaceVariant = Color(0xFFF3EDF7)      // Light lilac tinted tile
-val BentoHeroContainer = Color(0xFFEADDFF)       // Hero Lavender card
-val BentoHeroOnContainer = Color(0xFF21005D)     // Deep Royal Violet text/icons
-val BentoBorder = Color(0xFFCAC4D0)              // Crisp tile border
-val BentoBorderLight = Color(0xFFE7E0EC)         // Subtle tile border
-val BentoTextPrimary = Color(0xFF1D1B20)         // Slate Onyx
-val BentoTextSecondary = Color(0xFF49454F)       // Neutral Muted
-val BentoPrimary = Color(0xFF6750A4)             // Signature Purple Accent
+// ==========================================
+// Vivid Precision Design System Color Tokens
+// ==========================================
 
-// Bento Accent Badge Colors
-val BentoBadgeSky = Color(0xFFD3E3FD)            // Soft sky blue badge
-val BentoBadgeSkyText = Color(0xFF041E49)        // Deep navy text
-val BentoBadgeMint = Color(0xFFC4EED0)           // Soft sage/mint badge
-val BentoBadgeMintText = Color(0xFF072711)       // Forest green text
-val BentoBadgeAlert = Color(0xFFFFDAD6)          // Urgent Coral badge
-val BentoBadgeAlertText = Color(0xFF410002)      // Deep Crimson text
-val BentoBadgeAmber = Color(0xFFFEF3C7)          // Warm Amber badge
-val BentoBadgeAmberText = Color(0xFF78350F)      // Deep Amber text
+val VividPrimary = Color(0xFF4648D4)               // Electric Violet Primary
+val VividOnPrimary = Color(0xFFFFFFFF)
+val VividPrimaryContainer = Color(0xFF6063EE)
+val VividOnPrimaryContainer = Color(0xFFFFFBFF)
+val VividInversePrimary = Color(0xFFC0C1FF)
 
-// Brand aliases for compatibility across views
-val BrandPrimary = BentoHeroOnContainer
-val BrandPrimaryVariant = Color(0xFF381E72)
-val BrandSecondary = BentoPrimary
-val BrandSecondaryContainer = BentoHeroContainer
-val BrandAccent = Color(0xFF386A20)
-val BrandBackgroundLight = BentoBackground
-val BrandSurfaceLight = BentoSurface
-val BrandSurfaceLightVariant = BentoSurfaceVariant
+val VividSecondary = Color(0xFF006591)             // Sky Blue / Precision Blue
+val VividOnSecondary = Color(0xFFFFFFFF)
+val VividSecondaryContainer = Color(0xFF39B8FD)
+val VividOnSecondaryContainer = Color(0xFF004666)
 
-// Dark Theme Colors
-val BrandBackgroundDark = Color(0xFF141218)
-val BrandSurfaceDark = Color(0xFF211F26)
-val BrandSurfaceDarkVariant = Color(0xFF2B2930)
-val BrandBorderDark = Color(0xFF49454F)
+val VividTertiary = Color(0xFF904900)              // Warm Amber / Bronze
+val VividOnTertiary = Color(0xFFFFFFFF)
+val VividTertiaryContainer = Color(0xFFB55D00)
+val VividOnTertiaryContainer = Color(0xFFFFFBFF)
 
-// Functional Status Colors (Bento aligned)
-val StatusWon = Color(0xFF1B6E32)                // Rich Emerald
-val StatusWonContainer = BentoBadgeMint
-val StatusProgress = Color(0xFF0B57D0)           // Sky Blue
-val StatusProgressContainer = BentoBadgeSky
-val StatusNegotiation = Color(0xFFB45309)        // Amber
-val StatusNegotiationContainer = BentoBadgeAmber
-val StatusLost = Color(0xFFB3261E)               // Red Alert
-val StatusLostContainer = BentoBadgeAlert
-val StatusPurple = BentoPrimary
-val StatusPurpleContainer = BentoHeroContainer
-val StatusTeal = Color(0xFF006A60)
-val StatusTealContainer = Color(0xFFC4EED0)
+val VividError = Color(0xFFBA1A1A)
+val VividOnError = Color(0xFFFFFFFF)
+val VividErrorContainer = Color(0xFFFFDAD6)
+val VividOnErrorContainer = Color(0xFF93000A)
+
+val VividBackground = Color(0xFFF8F9FF)            // Lightest slate tint
+val VividOnBackground = Color(0xFF0B1C30)          // Near-black Onyx
+
+val VividSurface = Color(0xFFF8F9FF)
+val VividSurfaceDim = Color(0xFFCBDBF5)
+val VividSurfaceBright = Color(0xFFF8F9FF)
+val VividSurfaceContainerLowest = Color(0xFFFFFFFF) // Pure white card surface
+val VividSurfaceContainerLow = Color(0xFFEFF4FF)
+val VividSurfaceContainer = Color(0xFFE5EEFF)
+val VividSurfaceContainerHigh = Color(0xFFDCE9FF)
+val VividSurfaceContainerHighest = Color(0xFFD3E4FE)
+val VividSurfaceVariant = Color(0xFFD3E4FE)
+
+val VividOnSurface = Color(0xFF0B1C30)
+val VividOnSurfaceVariant = Color(0xFF464554)
+val VividInverseSurface = Color(0xFF213145)
+val VividInverseOnSurface = Color(0xFFEAF1FF)
+
+val VividOutline = Color(0xFF767586)
+val VividOutlineVariant = Color(0xFFC7C4D7)
+val VividSurfaceTint = Color(0xFF494BD6)
+
+// Fixed Variants
+val VividPrimaryFixed = Color(0xFFE1E0FF)
+val VividPrimaryFixedDim = Color(0xFFC0C1FF)
+val VividOnPrimaryFixed = Color(0xFF07006C)
+val VividOnPrimaryFixedVariant = Color(0xFF2F2EBE)
+
+val VividSecondaryFixed = Color(0xFFC9E6FF)
+val VividSecondaryFixedDim = Color(0xFF89CEFF)
+val VividOnSecondaryFixed = Color(0xFF001E2F)
+val VividOnSecondaryFixedVariant = Color(0xFF004C6E)
+
+val VividTertiaryFixed = Color(0xFFFFDCC5)
+val VividTertiaryFixedDim = Color(0xFFFFB783)
+val VividOnTertiaryFixed = Color(0xFF301400)
+val VividOnTertiaryFixedVariant = Color(0xFF703700)
+
+// Bento & Component Semantic Mapping to Vivid Precision
+val BentoBackground = VividBackground
+val BentoSurface = VividSurfaceContainerLowest
+val BentoSurfaceVariant = VividSurfaceContainerLow
+val BentoHeroContainer = VividPrimaryFixed
+val BentoHeroOnContainer = VividOnPrimaryFixed
+val BentoBorder = VividOutlineVariant
+val BentoBorderLight = VividSurfaceContainerHighest
+val BentoTextPrimary = VividOnSurface
+val BentoTextSecondary = VividOnSurfaceVariant
+val BentoPrimary = VividPrimary
+
+// Badges & Status Chips
+val BentoBadgeSky = VividSecondaryFixed
+val BentoBadgeSkyText = VividOnSecondaryFixed
+val BentoBadgeMint = Color(0xFFD1FAE5)
+val BentoBadgeMintText = Color(0xFF065F46)
+val BentoBadgeAlert = VividErrorContainer
+val BentoBadgeAlertText = VividOnErrorContainer
+val BentoBadgeAmber = VividTertiaryFixed
+val BentoBadgeAmberText = VividOnTertiaryFixed
+
+// Brand Aliases
+val BrandPrimary = VividPrimary
+val BrandPrimaryVariant = VividPrimaryContainer
+val BrandSecondary = VividSecondary
+val BrandSecondaryContainer = VividSecondaryContainer
+val BrandAccent = VividTertiary
+val BrandBackgroundLight = VividBackground
+val BrandSurfaceLight = VividSurfaceContainerLowest
+val BrandSurfaceLightVariant = VividSurfaceContainerLow
+
+// Dark Theme Palette
+val BrandBackgroundDark = Color(0xFF0B1420)
+val BrandSurfaceDark = Color(0xFF132030)
+val BrandSurfaceDarkVariant = Color(0xFF1C2C40)
+val BrandBorderDark = Color(0xFF3B4B60)
+
+// Functional Status Colors
+val StatusWon = Color(0xFF059669)
+val StatusWonContainer = Color(0xFFD1FAE5)
+val StatusProgress = VividSecondary
+val StatusProgressContainer = VividSecondaryFixed
+val StatusNegotiation = VividTertiary
+val StatusNegotiationContainer = VividTertiaryFixed
+val StatusLost = VividError
+val StatusLostContainer = VividErrorContainer
+val StatusPurple = VividPrimary
+val StatusPurpleContainer = VividPrimaryFixed
+val StatusTeal = Color(0xFF0D9488)
+val StatusTealContainer = Color(0xFFCCFBF1)
 
 // Office Sync Architecture Colors
-val FrontOfficeColor = Color(0xFF6750A4)         // Purple: CRM, Ventas, Marketing
-val MiddleOfficeColor = Color(0xFF006A60)        // Teal: Cotejo, Riesgo, Legal
-val BackOfficeColor = Color(0xFF1B6E32)          // Green: ERP, Facturación, Almacén
+val FrontOfficeColor = VividPrimary
+val MiddleOfficeColor = VividSecondary
+val BackOfficeColor = Color(0xFF059669)
+
 
